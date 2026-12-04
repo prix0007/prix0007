@@ -1,47 +1,50 @@
-### Hey there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
-<a href="https://discord.gg/ZVDKSTJurv">
-  <img align="left" alt="Prince's Discord" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/discord.svg" />
-</a>
-<a href="https://twitter.com/anuragiprince">
-  <img align="left" alt="Prince Anuragi | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />
-</a>
-<a href="https://www.linkedin.com/in/prince-anuragi-889188175/">
-  <img align="left" alt="Prince's LinkdeIN" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />
-</a>
+## Hi, I'm Prince 👋
 
-<!-- 
-![](https://visitor-badge.glitch.me/badge?page_id=abhisheknaiidu.abhisheknaiidu) -->
+**Frontend Engineer (React · TypeScript) — I build fast, accessible web products.**
 
-<br />
+🟢 **Open to work** · Bengaluru / Remote · [Hire me](https://prix0007.dev/hire) · [Résumé (PDF)](https://prix0007.dev/Prince-Anuragi-Resume.pdf)
 
-Hi, I'm [Prince Anuragi](https://prix.vercel.app), a Blockchain Developer and Software Engineer 🚀, currently, I'm a exploring L2 Solution for Blockchains and Smart Contract development 🙍🏽‍♂️ .
+[![Website](https://img.shields.io/badge/prix0007.dev-000?style=flat&logo=googlechrome&logoColor=white)](https://prix0007.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/prince-anuragi)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:princanurag07@gmail.com)
 
-  <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="500" height="320" />
-  
-**Talking about Personal Stuffs:**
+---
 
-- 👨🏽‍💻 Learning on Zero Knowledge proofs and rust;
-- 🌱 I’m currently building and learning to be better at efficient coding; 
-- 💬 Ask me about anything, I am happy to help;
-- 🦀 Trying Hard to become rustacean
-- 📫 How to reach me: [@AnuragiPrince](https://twitter.com/anuragiprince);
+I have ~5 years of experience with React, TypeScript and Next.js. Most recently I owned the frontend of
+[Voyager](https://voyager.online), the Starknet block explorer at Nethermind. On the side I build and ship
+products end to end, most recently [Outlai](https://outlai.io), an AI-native personal finance app.
 
-**Languages and Tools:**  
+### 💼 Experience
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/rust/rust.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/elixir/elixir.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
+- **Nethermind**, Frontend Engineer (Jan 2023 – Dec 2026)
+  - Led frontend for **Voyager**, the Starknet explorer, also offered white-label to partner chains
+  - Cut the JS bundle **~30% (1.3 MB → 900 KB)** with code splitting, lazy loading, virtualization and React Query caching
+  - Migrated the app from CSR to **SSR** for SEO and faster first load
+  - Built and launched the **Starknet staking dashboard**, and co-built the internal design system (Radix UI + Storybook)
+  - Moved third-party RPC integrations to an internal API gateway with zero downtime
+  - Shipped 300+ merged PRs in my first year; built the Starknet Remix plugin UI; ported `blst` from C to C# for the KZG Ceremony client
+- **Acyclic Labs**, Full Stack Developer (Aug – Dec 2022): Node.js backend and the `dripverse.js` SDK
+- **Uniris SAS**, Software Developer (Aug 2021 – Aug 2022): Archethic node (Elixir) and its Ledger Nano S app (C)
 
-<summary>📈 My GitHub Stats</summary>
+### 🚀 Projects
 
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=prix0007&show_icons=true&theme=gotham" alt="prix0007" />
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Outlai**](https://outlai.io) | AI-native personal finance app. An LLM agent turns plain-language expenses into records across 150+ currencies. Built solo. [App](https://app.outlai.io) · [Play Store](https://play.google.com/store/apps/details?id=io.outlai.app) | Flutter, Go, PostgreSQL, Anthropic API |
+| [**CryoShield**](https://cryoshield.app) | Seals seed phrases and 2FA backup codes in the browser, stores them on OP Mainnet + Arweave, and unlocks them only with a FIDO2 security key. [Source](https://github.com/prix0007/cryoshield) | TypeScript, Solidity, WebAuthn |
+| [**Rhizomon**](https://rhizomon.com) | Local-first 3D map of the devices on your LAN. No cloud, no account, no telemetry. [Source](https://github.com/prix0007/rhizomon) | Rust, JavaScript, 3D in the browser |
+| [**KathaLeaf**](https://folio.photography) | In-browser photo book maker. Photos never leave your device; exports print-ready CMYK PDFs. | Next.js, TypeScript |
+| **Revoke Stark** | Review and revoke token approvals on Starknet. [Frontend](https://github.com/prix0007/revoke-fe) · [Backend](https://github.com/prix0007/revoke-be) | Next.js, Go, Gin, PostgreSQL |
 
-</details>
+### 🛠️ Tech
 
-# Let's build the future together.
+**Frontend:** React, Next.js, React Query, Radix UI, Vite, SSR, accessibility (WCAG)<br>
+**Languages:** TypeScript, JavaScript, Go, Rust, SQL, HTML/CSS<br>
+**Testing:** Jest, React Testing Library, Playwright, Storybook<br>
+**Backend:** Node.js, NestJS, Gin, PostgreSQL, REST, JSON-RPC<br>
+**AI:** Anthropic API, prompt caching, LLM cost optimization, Claude Code<br>
+**Web3:** Solidity, Cairo, Starknet, EVM
+
+---
+
+📫 Hiring for a frontend or full-stack role? Reach me at [princanurag07@gmail.com](mailto:princanurag07@gmail.com) or on [LinkedIn](https://linkedin.com/in/prince-anuragi).
