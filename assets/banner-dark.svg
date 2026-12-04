@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Prince Anuragi — Frontend &amp; AI Engineer">
+  <style>
+    .serif { font-family: 'Instrument Serif', Georgia, 'Times New Roman', serif; }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .fade { opacity: 0; animation: in .8s ease-out forwards; }
+    .d1 { animation-delay: .1s } .d2 { animation-delay: .4s } .d3 { animation-delay: .7s } .d4 { animation-delay: 1s }
+    @keyframes in { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    .pulse { animation: pulse 2s ease-in-out infinite; transform-origin: 62px 216px; }
+    @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+    .role { opacity: 0; animation: cycle 9s infinite; }
+    .r2 { animation-delay: 3s } .r3 { animation-delay: 6s }
+    @keyframes cycle { 0% { opacity: 0 } 4%,30% { opacity: 1 } 34%,100% { opacity: 0 } }
+  </style>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#23262e" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="85%" cy="20%" r="60%">
+      <stop offset="0" stop-color="#fa7838" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#fa7838" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fadeGrid" x1="0" x2="1">
+      <stop offset="0" stop-color="#0b0c0f" stop-opacity="1"/>
+      <stop offset="1" stop-color="#0b0c0f" stop-opacity=".2"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="260" rx="16" fill="#0b0c0f"/>
+  <rect width="900" height="260" rx="16" fill="url(#grid)" opacity=".55"/>
+  <rect width="900" height="260" rx="16" fill="url(#fadeGrid)"/>
+  <rect width="900" height="260" rx="16" fill="url(#glow)"/>
+  <rect x=".5" y=".5" width="899" height="259" rx="15.5" fill="none" stroke="#23262e"/>
+
+  <text x="48" y="58" class="mono fade d1" font-size="14" fill="#a3a8b8">~/prix0007 <tspan fill="#fa7838">$</tspan> whoami</text>
+  <text x="46" y="128" class="serif fade d2" font-size="64" fill="#f8f6f2">Prince Anuragi<tspan fill="#fa7838">.</tspan></text>
+
+  <g class="mono" font-size="18" fill="#f8f6f2">
+    <text x="48" y="168" class="fade d3"><tspan fill="#fa7838">&gt;</tspan></text>
+    <text x="70" y="168" class="role">Frontend engineer · React, TypeScript, Next.js</text>
+    <text x="70" y="168" class="role r2">AI systems · LLM agents, Anthropic API, cost tuning</text>
+    <text x="70" y="168" class="role r3">Infra &amp; networks · servers, CI/CD, LAN tooling</text>
+  </g>
+
+  <g class="fade d4">
+    <rect x="48" y="200" width="300" height="32" rx="16" fill="#fa7838" fill-opacity=".12" stroke="#fa7838" stroke-opacity=".5"/>
+    <circle cx="66" cy="216" r="5" fill="#22c55e" class="pulse"/>
+    <text x="80" y="221" class="mono" font-size="13" fill="#f8f6f2">Open to work · Bengaluru / Remote</text>
+  </g>
+
+  <g class="mono fade d4" font-size="13" fill="#a3a8b8" text-anchor="end">
+    <text x="852" y="221">prix0007.dev<tspan fill="#fa7838" class="cursor">_</tspan></text>
+  </g>
+</svg>
